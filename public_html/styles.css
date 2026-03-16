@@ -1,0 +1,44 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 16, 2026, 11:04:29 AM
+    Author     : ADMIN
+*/
+.animate-fade {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.tab-btn {
+    transition: all 0.2s ease;
+    background-color: white;
+    white-space: nowrap;
+}
+
+.active-tab {
+    background-color: #1a73e8 !important;
+    /* Màu xanh Google */
+    color: white !important;
+    border-color: #1a73e8 !important;
+    box-shadow: 0 1px 3px rgba(60, 64, 67, 0.3);
+}
+
+#tabs {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+#tabs::-webkit-scrollbar {
+    display: none;
+}

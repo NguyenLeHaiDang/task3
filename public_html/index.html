@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-gray-50 p-4 md:p-10 font-sans">
+
+    <div id="weather-app" class="max-w-4xl mx-auto bg-white p-6 rounded-xl shadow-md border border-gray-100">
+        <div id="loader" class="text-center py-10">Loading data...</div>
+
+        <div id="main-content" class="hidden">
+            <div class="mb-6">
+                <h1 id="city-name" class="text-2xl font-bold text-gray-800">Ha Noi, Vietnam</h1>
+                <p id="current-time" class="text-gray-500"></p>
+            </div>
+
+            <div class="flex flex-wrap items-center mb-10 gap-8">
+                <div class="flex items-center">
+                    <img id="weather-icon" src="" alt="icon" class="w-20 h-20 -ml-4">
+                    <span class="text-7xl font-light tracking-tighter" id="current-temp">--<span
+                            class="text-3xl align-top">°F</span></span>
+                </div>
+                <div class="text-gray-600 text-sm grid grid-cols-1 gap-1">
+                    <p>Precipitation: <span id="precip" class="font-medium">--%</span></p>
+                    <p>Humidity: <span id="humidity" class="font-medium">--%</span></p>
+                    <p>Wind: <span id="wind-speed" class="font-medium">-- mph</span></p>
+                </div>
+            </div>
+
+            <div id="tabs" class="flex flex-wrap gap-2 mb-6">
+                <button
+                    class="tab-btn px-4 py-2 rounded-full border border-gray-200 text-sm flex items-center gap-2 active-tab"
+                    data-type="temp">
+                    <i class="fas fa-thermometer-half"></i> Temperature
+                </button>
+                <button
+                    class="tab-btn px-4 py-2 rounded-full border border-gray-200 text-sm flex items-center gap-2 text-gray-500 hover:bg-gray-50"
+                    data-type="precip">
+                    <i class="fas fa-cloud-rain"></i> Precipitation
+                </button>
+                <button
+                    class="tab-btn px-4 py-2 rounded-full border border-gray-200 text-sm flex items-center gap-2 text-gray-500 hover:bg-gray-50"
+                    data-type="wind">
+                    <i class="fas fa-wind"></i> Wind
+                </button>
+                <button
+                    class="tab-btn px-4 py-2 rounded-full border border-gray-200 text-sm flex items-center gap-2 text-gray-500 hover:bg-gray-50"
+                    data-type="uv">
+                    <i class="fas fa-sun"></i> UV Index
+                </button>
+                <button
+                    class="tab-btn px-4 py-2 rounded-full border border-gray-200 text-sm flex items-center gap-2 text-gray-500 hover:bg-gray-50"
+                    data-type="sun">
+                    <i class="fas fa-cloud-sun"></i> Sunset and Sunrise
+                </button>
+            </div>
+
+            <div id="hourly-container" class="flex justify-between overflow-x-auto py-4 mb-8 no-scrollbar">
+            </div>
+
+            <div id="daily-container" class="grid grid-cols-4 md:grid-cols-7 gap-4 border-t pt-8 text-center">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
